@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "273665306994",
+    "project_id": "cervical-cancer-diagnosis",
+    "storage_bucket": "cervical-cancer-diagnosis.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273665306994:android:2162c82d6574c0dbe4edeb",
+        "android_client_info": {
+          "package_name": "com.example.cervical_cancer_diagnosis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYwI1BJTSRYPQnulHon0YjBGTezZxT4A8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
